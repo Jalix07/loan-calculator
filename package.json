@@ -1,0 +1,40 @@
+{
+  "name": "loan-calculator",
+  "version": "1.0.0",
+  "description": "Free online loan calculator - Calculate mortgage, car loan, personal loan with amortization schedule and comparisons",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "keywords": [
+    "loan calculator",
+    "mortgage calculator",
+    "car loan calculator",
+    "amortization schedule",
+    "interest calculator",
+    "payment calculator"
+  ],
+  "dependencies": {
+    "next": "^14.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "chart.js": "^4.4.1",
+    "react-chartjs-2": "^5.2.0",
+    "date-fns": "^3.3.1",
+    "react-icons": "^5.0.1",
+    "framer-motion": "^11.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "@types/react": "^18.2.48",
+    "@types/react-dom": "^18.2.18",
+    "typescript": "^5.3.3",
+    "eslint": "^8.56.0",
+    "eslint-config-next": "^14.1.0",
+    "autoprefixer": "^10.4.17",
+    "postcss": "^8.4.33",
+    "tailwindcss": "^3.4.1"
+  }
+}
